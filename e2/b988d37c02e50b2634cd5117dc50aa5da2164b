@@ -1,0 +1,70 @@
+crates/winc-app/src/app/diff/navigate.rs
+  h_1cd0f22fd6a213 41-57
+crates/winc-app/src/app/editor/definition.rs
+  h_1cd0f22fd6a213 52-53,68,80
+crates/winc-app/src/app/input/actions.rs
+  h_1cd0f22fd6a213 98,896-897
+crates/winc-app/src/app/input/context_menu.rs
+  h_1cd0f22fd6a213 357-358,891
+crates/winc-app/src/app/input/context_menu/command_label.rs
+  h_1cd0f22fd6a213 398
+crates/winc-app/src/app/input/context_menu/present.rs
+  h_1cd0f22fd6a213 426,428-438
+crates/winc-app/src/app/input/context_menu/run.rs
+  h_1cd0f22fd6a213 907
+crates/winc-app/src/app/lsp/features.rs
+  h_1cd0f22fd6a213 123-143,150-153,190-196,322,782-811,892-900,920
+crates/winc-app/src/app/lsp/navigation.rs
+  h_1cd0f22fd6a213 4,59-60,91-93,101-112,115,118-125,128,130,132,135,139-169,171-172,174-178,180,182-197,206,214,217-246,254-392,399-409,430-432,439,582-587,624-811
+crates/winc-app/src/app/lsp/symbols.rs
+  h_1cd0f22fd6a213 30-39,50-51,116,118-119,169,186-193,215,218,302,313,332-336,341,346-350,358,397,400-408
+crates/winc-app/src/app/snapshot/lsp/interactive.rs
+  h_1cd0f22fd6a213 262-392
+crates/winc-app/src/keymap/action.rs
+  h_1cd0f22fd6a213 24-25
+crates/winc-app/src/keymap/action/english.rs
+  h_1cd0f22fd6a213 16
+crates/winc-app/src/keymap/action/group.rs
+  h_1cd0f22fd6a213 16,450
+crates/winc-app/src/keymap/action/list.rs
+  h_1cd0f22fd6a213 16
+crates/winc-app/src/keymap/action/title.rs
+  h_1cd0f22fd6a213 18
+crates/winc-app/src/keymap/import/ids.rs
+  h_1cd0f22fd6a213 26-33
+crates/winc-app/src/keymap/presets.rs
+  h_1cd0f22fd6a213 359
+crates/winc-app/src/view/editor/places.rs
+  h_1cd0f22fd6a213 269
+crates/winc-i18n/locales/en-US/commands.ftl
+  h_1cd0f22fd6a213 9
+crates/winc-i18n/locales/en-US/editor.ftl
+  h_1cd0f22fd6a213 92-95,108,111
+crates/winc-i18n/locales/en-US/lsp.ftl
+  h_1cd0f22fd6a213 88-89
+crates/winc-i18n/locales/zh-CN/commands.ftl
+  h_1cd0f22fd6a213 9
+crates/winc-i18n/locales/zh-CN/editor.ftl
+  h_1cd0f22fd6a213 77,84,87
+crates/winc-i18n/locales/zh-CN/lsp.ftl
+  h_1cd0f22fd6a213 79-80
+crates/winc-lsp/src/client/tests.rs
+  h_1cd0f22fd6a213 677-823
+crates/winc-lsp/src/client/writer.rs
+  h_1cd0f22fd6a213 731
+crates/winc-lsp/src/client/writer/interactive.rs
+  h_1cd0f22fd6a213 24-42,102-104
+crates/winc-lsp/src/protocol/interactive.rs
+  h_1cd0f22fd6a213 26-27,309-339,381,583-600,693-698,734-735,775-776,799-801,827-830,861
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e2b988d37c02e50b2634cd5117dc50aa5da2164b",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
