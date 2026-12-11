@@ -1,0 +1,26 @@
+crates/winc-app/src/app/lsp.rs
+  h_1cd0f22fd6a213 93-96,129-133,235-239,320-322,406-407,450-451,474,484,501-502,512-517,773
+crates/winc-app/src/app/lsp/hub.rs
+  h_1cd0f22fd6a213 211-248
+crates/winc-app/src/app/lsp/prompt.rs
+  h_1cd0f22fd6a213 192,211-213
+crates/winc-app/src/app/snapshot/lsp/windows.rs
+  h_1cd0f22fd6a213 235-315
+crates/winc-lsp/src/lib.rs
+  h_1cd0f22fd6a213 14-16
+crates/winc-lsp/src/server.rs
+  h_1cd0f22fd6a213 288-354,360,366-373,375,392-393,395-400
+crates/winc-lsp/src/server/tests.rs
+  h_1cd0f22fd6a213 265-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3f29b5762b4d55798898aabc08601f0ea50203b7",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
