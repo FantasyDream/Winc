@@ -1,0 +1,21 @@
+crates/winc-app/src/app/lsp/actions.rs
+  s_73c52887a20064::t_2286413a9cc82e 170,390-403
+crates/winc-app/src/app/lsp/actions/tests.rs
+  s_73c52887a20064::t_a0d92d1f5e5218 65-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c0dbf44ddb518a30513e17ba6d86983353a8f6f1",
+  "prompts": {},
+  "sessions": {
+    "s_73c52887a20064": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6867be21-4f43-42ed-b1d8-d0a5eb8b8e57",
+        "model": "headless"
+      },
+      "human_author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
